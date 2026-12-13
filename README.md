@@ -4,7 +4,7 @@ Static website for La Bella Vita, a luxury coffee cart serving Gig Harbor, Washi
 
 - `index.html` is the whole site; `thanks.html` is the page shown after an inquiry is sent.
 - `images/` holds the photos.
-- Hosted on Netlify. Every push to `main` goes live automatically. Changes made on a branch with a pull request get a Netlify preview link first.
+- Hosted on Netlify (project: la-bella-vita-site). The repository is public because Netlify's free plan only builds public repositories owned by an organization. Every push to `main` goes live automatically. Changes made on a branch with a pull request get a Netlify preview link first.
 - The inquiry form uses Netlify Forms (form name `inquiry`). Set email notifications in Netlify under Forms.
 - The "Book a call" button links to `BOOKING_PAGE_URL` until the Google Calendar booking page is ready.
 
