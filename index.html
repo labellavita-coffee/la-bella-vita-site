@@ -273,50 +273,22 @@ img{max-width:100%}
 <div style="display:flex;flex-wrap:wrap;gap:20px">
 <div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
 <label for="f-name" style="font-size:14px;font-weight:600">Your name</label>
-<input id="f-name" name="name" required type="text" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
+<input id="f-name" name="name" required type="text" autocomplete="name" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
 </div>
 <div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
-<label for="f-email" style="font-size:14px;font-weight:600">Email</label>
-<input id="f-email" name="email" required type="email" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
+<label for="f-phone" style="font-size:14px;font-weight:600">Phone</label>
+<input id="f-phone" name="phone" required type="tel" autocomplete="tel" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
 </div>
 </div>
 <div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
+<label for="f-email" style="font-size:14px;font-weight:600">Email</label>
+<input id="f-email" name="email" required type="email" autocomplete="email" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
+</div>
 <div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
 <label for="f-date" style="font-size:14px;font-weight:600">Event date</label>
 <input id="f-date" name="event-date" required type="date" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
 </div>
-<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
-<label for="f-type" style="font-size:14px;font-weight:600">Type of event</label>
-<select id="f-type" name="event-type" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
-<option>Wedding</option>
-<option>Baby shower</option>
-<option>Private celebration</option>
-<option>Something else</option>
-</select>
-</div>
-</div>
-<div style="display:flex;flex-wrap:wrap;gap:20px">
-<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
-<label for="f-guests" style="font-size:14px;font-weight:600">Guest count</label>
-<select id="f-guests" name="guest-count" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
-<option>Under 50</option>
-<option>50 to 100</option>
-<option>100 to 200</option>
-<option>200 or more</option>
-</select>
-</div>
-<div style="flex:1 1 220px;min-width:0;display:flex;flex-direction:column;gap:8px">
-<label for="f-venue" style="font-size:14px;font-weight:600">Venue or city</label>
-<input id="f-venue" name="venue" required type="text" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
-</div>
-</div>
-<div style="display:flex;flex-direction:column;gap:8px">
-<label for="f-drink" style="font-size:14px;font-weight:600">What's your favorite drink?</label>
-<input id="f-drink" name="favorite-drink" type="text" style="box-sizing:border-box;width:100%;height:52px;padding:0 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px">
-</div>
-<div style="display:flex;flex-direction:column;gap:8px">
-<label for="f-vision" style="font-size:14px;font-weight:600">Tell us about your vision</label>
-<textarea id="f-vision" name="vision" rows="5" style="box-sizing:border-box;width:100%;padding:14px 16px;border:1px solid #BDB2A5;background:#F7F4EF;color:#2B211C;font-size:16px;line-height:1.5;resize:vertical"></textarea>
 </div>
 <div>
 <button type="submit" style="min-height:52px;padding:0 34px;border:0;background:#2B211C;color:#EFEAE3;font-size:16px;font-weight:600;letter-spacing:.02em;cursor:pointer">Send inquiry</button>
