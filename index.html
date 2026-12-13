@@ -29,16 +29,28 @@ img{max-width:100%}
 <div style="width:100%;box-sizing:border-box;background:#EFEAE3;color:#2B211C;font-family:'Hanken Grotesk',system-ui,sans-serif;font-size:18px;line-height:1.65">
 
 <!-- NAV -->
+<style>
+@media (max-width:760px){
+.lbv-logo{order:1;font-size:34px!important}
+.lbv-cta{order:2;padding:10px 16px!important;font-size:15px}
+.lbv-nav{order:3;flex-basis:100%;margin-left:0!important}
+}
+@media (max-width:360px){
+.lbv-row{column-gap:12px!important}
+.lbv-logo{font-size:26px!important}
+.lbv-cta{padding:9px 12px!important;font-size:14px!important}
+}
+</style>
 <header style="padding:28px clamp(20px,4.5vw,64px) 0">
-<div style="max-width:1312px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px">
-<a href="#top" style="font-family:'Pinyon Script',cursive;font-size:40px;line-height:1;color:#2B211C">La Bella Vita</a>
-<nav style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:15px;font-weight:500">
+<div class="lbv-row" style="max-width:1312px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px">
+<a href="#top" class="lbv-logo" style="font-family:'Pinyon Script',cursive;font-size:40px;line-height:1;color:#2B211C">La Bella Vita</a>
+<nav class="lbv-nav" style="margin-left:auto;display:flex;gap:8px 28px;font-size:15px;font-weight:500">
 <a href="#events" style="padding:10px 0">Events</a>
 <a href="#cart" style="padding:10px 0">The cart</a>
 <a href="#menu" style="padding:10px 0">Menu</a>
 <a href="#gallery" style="padding:10px 0">Gallery</a>
-<a href="#inquire" style="display:inline-block;padding:12px 22px;background:#2B211C;color:#EFEAE3;font-weight:600;letter-spacing:.02em">Check your date</a>
 </nav>
+<a href="#inquire" class="lbv-cta" style="display:inline-block;font-size:15px;padding:12px 22px;background:#2B211C;color:#EFEAE3;font-weight:600;letter-spacing:.02em">Check your date</a>
 </div>
 </header>
 
